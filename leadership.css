@@ -10,4 +10,7 @@
 #impact .org-item h4{font-size:18px;line-height:1.5;letter-spacing:-.035em;margin:0 0 12px;text-wrap:initial}
 #impact .org-item p{font-size:15px;line-height:1.8;color:#53627a;letter-spacing:-.015em;margin:0}
 #impact .org-item .org-change{margin-top:16px;padding:12px 14px;border:0;border-radius:8px;background:#f4f7fc;color:#344a6b;font-size:14px;line-height:1.75}
+#impact .org-common{margin-top:24px;padding:20px 28px;border:1px solid var(--line);border-radius:14px;background:#fff}
+#impact .org-common h3{margin:0 0 6px;font-size:17px;line-height:1.55;letter-spacing:-.025em}
+#impact .org-common p{font-size:15px;line-height:1.8;color:#53627a}
 @media(min-width:851px) and (max-width:1100px){#impact .org-company{padding:24px 24px 4px}#impact .org-item h4{font-size:17px}}

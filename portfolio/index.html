@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f1f6ff"><meta name="description" content="송경진 QA 포트폴리오. 에버엑스와 셀렉트스타에서 맡은 제품 검증, 테스트 자동화 코드와 직접 만든 웹·앱 QA 도구를 소개합니다.">
+<meta name="theme-color" content="#f1f6ff"><meta name="description" content="기획 단계부터 참여한 제품 QA, 개발팀과의 협업, QA 팀 운영과 테스트 자동화 경험을 담은 송경진의 포트폴리오입니다.">
 <title>송경진 | QA Engineer</title>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../home.css">
@@ -23,8 +23,8 @@
 <link rel="stylesheet" href="../principles.css">
 </head>
 <body>
-<a class="skip" href="#work">본문 바로가기</a>
-<header class="top"><div class="wrap bar"><a class="brand" href="#home" aria-label="송경진 포트폴리오 처음으로"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span><span>송경진<small class="brand-sub">QA ENGINEER</small></span></a><nav aria-label="주 메뉴"><a href="#career">경력</a><a href="#work">제품 경험</a><a href="#competencies">QA 역량</a><a href="#lab">AI·자동화</a><a href="#impact">팀 기여</a><a href="#principles">QA 원칙</a></nav><a class="nav-git home-link" href="../" aria-label="소개 화면으로 돌아가기">홈 <span aria-hidden="true">↗</span></a></div></header>
+<a class="skip" href="#home">본문 바로가기</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="#home" aria-label="송경진 포트폴리오 처음으로"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span><span>송경진<small class="brand-sub">QA ENGINEER</small></span></a><nav aria-label="주 메뉴"><a href="#career">경력</a><a href="#work">제품 경험</a><a href="#impact">팀 기여</a><a href="#competencies">QA 역량</a><a href="#lab">AI·자동화</a><a href="#principles">QA 원칙</a></nav><a class="nav-git home-link" href="../" aria-label="소개 화면으로 돌아가기">홈 <span aria-hidden="true">↗</span></a></div></header>
 <main id="home">
 <section class="hero"><div class="wrap hero-grid">
 <div class="hero-copy"><div class="role"><span class="rule"></span>QA Engineering</div>
@@ -32,74 +32,141 @@
 <a class="hero-scroll" href="#career">경력 여정 보기 <span aria-hidden="true">↓</span></a>
 </div></section>
 
-<section class="career-section" id="career"><div class="wrap career-grid"><div><div class="eyebrow">Career Journey</div><h2>다양한 제품에서 쌓아온 QA 경험</h2><p>디지털 헬스케어·데이터 플랫폼·핀테크 등 다양한 서비스에서 제품을 검증하고, 테스트 전략과 팀의 QA 운영 체계를 정리했습니다.</p></div><div class="timeline">
-<article><span class="period">2024.03 — 2025.12</span><h3>에버엑스 <small>QA Lead → PM·QA</small></h3><p>디지털 헬스케어 · MORA, Flexum</p><ul class="career-points"><li>기획 단계 QA부터 세 제품의 검증 범위·일정 조율</li><li>공통 회귀 자동화와 테스트 데이터 준비 도구 개발</li><li>Flexum 기획·개발관리와 QA 병행</li></ul></article>
-<article><span class="period">2020.10 — 2023.04</span><h3>셀렉트스타 <small>QA Lead</small></h3><p>데이터 플랫폼 · DATUMO, 캐시미션</p><ul class="career-points"><li>웹·앱·어드민의 기능·통합·회귀 검증</li><li>대량 데이터 업로드 기능과 처리 규모 확인</li><li>개발팀과 스프린트 단위 배포 주기 및 QA 절차 정리</li></ul></article>
-<details><summary>이전 경력 보기 <span aria-hidden="true">＋</span></summary><dl><dt>스트리미 · 고팍스</dt><dd>2019.11–2020.08 · 거래소 웹·앱 QA</dd><dt>DECENTRON</dt><dd>2018.05–2019.06 · 거래소 QA·신규 기능 기획</dd><dt>BNSWORKS · Syrup Wallet</dt><dd>2014.08–2018.02 · 모바일 지갑 웹·앱 QA</dd><dt>테스트이앤씨</dt><dd>2012.07–2013.10 · 스토어 서비스 QA</dd><dt>와이즈와이어즈 대행</dt><dd>2010.12–2012.06 · 모바일 게임·웹 QA</dd></dl></details></div></div></section>
+<section class="career-section" id="career"><div class="wrap career-grid">
+  <div><div class="eyebrow">Career Journey</div><h2>다양한 제품에서 쌓아온 QA 경험</h2>
+    <p>디지털 헬스케어·데이터 플랫폼·핀테크 등 다양한 서비스에서 제품을 검증하고, 테스트 전략과 팀의 QA 운영 체계를 정리했습니다.</p>
+  </div>
+  <div class="timeline">
+    <article><span class="period">2024.03 — 2025.12</span><h3>에버엑스 <small>QA Lead → Flexum PM·QA</small></h3>
+      <p>디지털 헬스케어 · Flexum, MORA RTM/REHAB, MORA Cure</p>
+      <ul class="career-points">
+        <li>세 제품의 기획 단계부터 테스트 케이스(TC) 설계·실행</li>
+        <li>Flexum 검진 앱 기능 테스트 및 앱 서버를 통한 Windows PC 결과 전송 통합 테스트</li>
+        <li>MORA RTM/REHAB 관리자 웹·사용자 앱의 기능·통합·회귀 테스트</li>
+        <li>MORA Cure 관리자 웹·사용자 앱의 기능 테스트 및 주차별 환자 데이터 검증</li>
+        <li>Flexum PM으로서 사용자 조사 결과를 업데이트 우선순위에 반영</li>
+        <li>제품별로 경험이 많은 QA가 검증을 맡도록 담당과 일정 조율</li>
+        <li>신규 팀원에게 테스트 케이스 관리 기준과 검증 사례 공유</li>
+      </ul>
+    </article>
+    <article><span class="period">2020.10 — 2023.04</span><h3>셀렉트스타 <small>QA Lead</small></h3>
+      <p>데이터 플랫폼 · DATUMO, 캐시미션</p>
+      <ul class="career-points">
+        <li>DATUMO·캐시미션 기획 단계에서 요구사항 검토 및 테스트 설계</li>
+        <li>백엔드 개발자와 수십만 건의 데이터를 올려 DATUMO의 처리 한도 확인</li>
+        <li>캐시미션 웹·Android·iOS·관리자 웹의 기능·통합·회귀 테스트 수행</li>
+        <li>운영 중 접수된 이슈를 재현해 발생 조건을 개발팀에 공유</li>
+        <li>QA 동료 합류 후 플랫폼별 역할 분담과 공통 테스트 환경 정리</li>
+        <li>개발 리더들과 스프린트 단위 배포·검증 절차 정립</li>
+      </ul>
+    </article>
+    <details><summary>이전 경력 보기 <span aria-hidden="true">＋</span></summary><dl>
+      <dt>스트리미 · 고팍스</dt><dd>2019.11–2020.08 · 거래소 웹·앱 출시 검증, 스크럼 마스터 업무 지원</dd>
+      <dt>DECENTRON</dt><dd>2018.05–2019.06 · 거래소 3곳 QA 총괄 및 기능·통합·시스템 테스트<br>펀드·스테이킹 기능 기획</dd>
+      <dt>BNSWORKS · Syrup Wallet</dt><dd>2014.08–2018.02 · 모바일 지갑 웹·Android·iOS의 단위·통합·시스템·인수·회귀 테스트<br>앱 스토어 버전 관리</dd>
+      <dt>테스트이앤씨</dt><dd>2012.07–2013.10 · Samsung Apps·T-store 테스트 케이스 작성 및 개발 단계 QA</dd>
+      <dt>와이즈와이어즈 대행</dt><dd>2010.12–2012.06 · NHN 모바일 게임·웹 QA, 삼성 Video HUB 북미 서비스 QA 및 팀 운영</dd>
+    </dl></details>
+  </div>
+</div></section>
 <section class="section dossier-work" id="work" aria-labelledby="work-heading"><div class="wrap">
   <div class="dossier-section-head">
     <div class="eyebrow">Product QA Experience</div>
     <h2 id="work-heading">검증한 제품과 QA 기여</h2>
-    <p class="section-description">제품별 품질 과제를 파악하고, 검증 기준을 실제 동작으로 확인했습니다. 제가 맡은 기여와 결과를 구분해 정리했습니다.</p>
+    <p class="section-description">기획 단계부터 참여한 제품별 QA 범위와 개발팀과의 협업, 검증을 통해 확보한 성과를 정리했습니다.</p>
   </div>
   <div class="dossier-layout">
     <nav class="dossier-index" aria-label="제품 사례 선택">
-      <a href="#case-flexum" data-product="flexum"><span>에버엑스</span><strong>Flexum</strong><small>기획·실기기·결과지 검증</small></a>
-      <a href="#case-mora" data-product="mora"><span>에버엑스 · 디지털 헬스케어</span><strong>MORA <span class="product-subname">RTM / REHAB</span></strong><small>공통 회귀 자동화</small></a>
-      <a href="#case-cure" data-product="cure"><span>에버엑스</span><strong>MORA Cure</strong><small>기획 단계부터 임상 QA</small></a>
-      <a href="#case-datumo" data-product="datumo"><span>셀렉트스타</span><strong>DATUMO</strong><small>대량 데이터 업로드 검증</small></a>
-      <a href="#case-cash" data-product="cash"><span>셀렉트스타</span><strong>캐시미션</strong><small>웹·앱·어드민 통합 검증</small></a>
+      <a href="#case-flexum" data-product="flexum"><span>에버엑스</span><strong>Flexum</strong><small>PM·QA · 검진 기능과 결과 전송</small></a>
+      <a href="#case-mora" data-product="mora"><span>에버엑스</span><strong>MORA <span class="product-subname">RTM / REHAB</span></strong><small>관리자 웹·사용자 앱 QA</small></a>
+      <a href="#case-cure" data-product="cure"><span>에버엑스</span><strong>MORA Cure</strong><small>관리자 웹·사용자 앱 임상 QA</small></a>
+      <a href="#case-datumo" data-product="datumo"><span>셀렉트스타</span><strong>DATUMO</strong><small>기획 단계부터 상용화 QA</small></a>
+      <a href="#case-cash" data-product="cash"><span>셀렉트스타</span><strong>캐시미션</strong><small>웹·모바일·관리자 웹 QA</small></a>
     </nav>
     <div class="dossier-content">
       <article id="case-flexum" class="dossier-panel" data-case="flexum" aria-labelledby="title-flexum">
-        <header><p class="dossier-meta">에버엑스 <span>·</span> PM·QA</p><h3 id="title-flexum">Flexum</h3><p class="dossier-deck">기획의 의도를 검증 기준으로 연결하고, 결과지 생성까지 확인했습니다.</p></header>
+        <header><p class="dossier-meta">에버엑스 <span>·</span> PM·QA</p><h3 id="title-flexum">Flexum</h3><p class="dossier-deck">업데이트를 조율하면서 실제 검진과 결과 전송을 직접 테스트했습니다.</p></header>
         <dl class="case-facts">
-          <div><dt>품질 과제</dt><dd>Android 셋톱박스에서 동작하는 근골격계 분석 소프트웨어의 기획·개발관리와 QA를 함께 맡았습니다. 검사 결과지 생성 과정과 실기기에서 간헐적으로 발생하는 크래시를 함께 검증해야 했습니다.</dd></div>
-          
-          <div class="case-contribution"><dt>주요 기여</dt><dd><p><strong>스쿼드 조직 관리와 기획·개발 조율.</strong> 스쿼드 운영과 개발관리를 맡고, 요구사항·사용자 만족도 조사를 바탕으로 업데이트 우선순위와 개발 일정을 조율했습니다. PRD·Figma의 기능 의도와 사용자 흐름을 TC 설계에 반영해 기획과 검증의 기준을 맞췄습니다.</p><p><strong>간헐적 실기기 이슈를 로그로 분석.</strong> Android 셋톱박스를 노트북에 연결하고, AI를 보조 도구로 활용해 이슈가 발생할 때까지 실행을 반복했습니다. 크래시 발생 시점의 Logcat을 추출·확인하고 로그 근거를 개발팀에 공유했습니다.</p><p><strong>AI 초안을 실제 제품 검증으로 연결.</strong> Figma MCP로 TC 초안을 작성하도록 구성했습니다. 문서만으로 확인하기 어려운 제품 로직과 결과지 생성 과정은 직접 검토해, 실제 검증에 사용할 항목으로 보완했습니다.</p></dd></div>
-          <div class="case-result"><dt>결과</dt><dd>Flexum은 의료기기 2등급 인증을 받았고 KMI 건강검진센터의 기본 검진 항목에 채택됐습니다.</dd></div>
+          <div><dt>제품·QA 범위</dt><dd>Android 셋톱박스에서 검진 앱의 기능을 테스트했습니다. 통합 테스트에서는 앱 서버를 구동하고 검진 결과가 Windows PC에 전달되는지 확인했습니다.</dd></div>
+          <div class="case-contribution"><dt>주요 기여</dt><dd>
+            <p><strong>5명 규모의 제품팀에서 PM과 QA 병행.</strong> 요구사항을 정리해 개발팀에 전달하고, 사용자 조사 결과를 바탕으로 업데이트 우선순위와 개발 일정을 조율했습니다. 기획 단계부터 테스트 케이스(TC)를 작성하고 테스트 전반을 수행했습니다.</p>
+            <p><strong>간헐적 크래시 재현과 로그 공유.</strong> Android 셋톱박스를 노트북에 연결하고, AI를 보조 도구로 활용해 이슈가 발생할 때까지 실행을 반복했습니다. Logcat으로 발생 시점의 로그를 추출하고 직접 확인해 개발팀에 공유했습니다.</p>
+            <p><strong>Figma MCP로 TC 초안 작성.</strong> 화면을 바탕으로 초안을 만들고, 화면만으로 확인하기 어려운 제품 로직과 결과지 생성 과정은 직접 검토해 검증 항목을 보완했습니다.</p>
+          </dd></div>
+          <div class="case-result"><dt>주요 성과</dt><dd>PM과 QA를 병행하며 제품 업데이트를 조율하고, 검진 기능부터 앱 서버를 통한 Windows PC 결과 전송까지 필요한 검증 범위를 유지했습니다.</dd></div>
+          <div class="case-status"><dt>제품 현황</dt><dd>의료기기 2등급 인증을 받았으며, KMI 건강검진센터의 기본 검진 항목에 채택됐습니다.</dd></div>
         </dl>
       </article>
       <article id="case-mora" class="dossier-panel" data-case="mora" aria-labelledby="title-mora">
-        <header><p class="dossier-meta">에버엑스 <span>·</span> 회귀 자동화</p><h3 id="title-mora">MORA RTM / REHAB</h3><p class="dossier-deck">중복되는 회귀 검증을 코드로 묶어, 출시 대응과 신규 기능 QA를 병행했습니다.</p></header>
+        <header><p class="dossier-meta">에버엑스 <span>·</span> 디지털 헬스케어 제품 QA</p><h3 id="title-mora">MORA RTM / REHAB</h3><p class="dossier-deck">기획 단계부터 관리자 웹과 사용자 앱의 QA를 맡았습니다.</p></header>
         <dl class="case-facts">
-          <div><dt>품질 과제</dt><dd>기존 제품과 화이트라벨 버전에 같은 처방 기능이 있었습니다. 새 기능을 검증하는 동안에도 두 버전에서 기존 동작을 반복해서 확인해야 했습니다.</dd></div>
-          
-          <div class="case-contribution"><dt>주요 기여</dt><dd><p><strong>화면과 데이터로 검증 근거 확보.</strong> API 응답 건수·화면 표시 건수·실제 목록 수를 대조하고, 불일치하면 비교값을 오류 메시지에 남겼습니다. Swagger·Postman으로 테스트 데이터를 직접 생성해 검증에 활용하고, 환자 데이터의 적합성도 확인했습니다.</p><p><strong>반복 실행할 수 있는 회귀 절차 구성.</strong> Python·Selenium·pytest로 공통 검증 코드를 직접 작성하고 실행 환경과 사용법을 팀에 공유했습니다. AI는 코드 리뷰를 보조하는 데 활용했습니다.</p></dd></div>
-          <div class="case-result"><dt>결과</dt><dd>회귀 테스트 자동화를 처음 도입했습니다. 화이트라벨 제품은 고객사에 성공적으로 납품됐으며, 자사 제품은 미국·싱가포르 등 해외 시장에서 운영되고 있습니다.</dd></div>
+          <div><dt>제품·QA 범위</dt><dd>회사 운영용 관리자 웹, 사용자에게 처방을 내리는 관리자 웹, 사용자 앱으로 구성된 재활 서비스입니다. 기능·통합 테스트로 제품 동작을 확인하고 화면과 API 데이터를 대조했습니다. 업데이트 후에는 기존 기능을 회귀 테스트했습니다.</dd></div>
+          <div class="case-contribution"><dt>주요 기여</dt><dd>
+            <p><strong>기획 단계부터 테스트 계획과 TC 작성.</strong> 관리자와 사용자의 기능 흐름을 검토하고, 화면별 검증 범위와 기대 결과를 테스트 케이스로 정리했습니다.</p>
+            <p><strong>화면과 API 데이터를 대조.</strong> Swagger·Postman으로 테스트 데이터를 준비해 환자 데이터의 적합성을 확인했습니다. API 응답 건수, 화면 표시 건수, 실제 목록 수를 비교했습니다.</p>
+            <p><strong>공통 회귀 검증 자동화.</strong> Python·Selenium·pytest로 자사 제품과 화이트라벨 제품의 공통 검증 코드를 직접 작성하고, 실행 환경과 사용법을 팀에 공유했습니다.</p>
+          </dd></div>
+          <div class="case-result"><dt>주요 성과</dt><dd>공통 회귀 검증을 자동화해 신규 기능 QA에 대응할 여력을 확보했습니다. 추가 QA 인력 없이 자사 제품과 화이트라벨 제품(타사 납품용)의 출시 검증과 상용화 지원을 병행했습니다.</dd></div>
+          <div class="case-status"><dt>제품 현황</dt><dd>화이트라벨 제품은 고객사에 납품됐으며, 자사 제품은 미국·싱가포르 등 해외에서 운영되고 있습니다.</dd></div>
         </dl>
       </article>
       <article id="case-cure" class="dossier-panel" data-case="cure" aria-labelledby="title-cure">
-        <header><p class="dossier-meta">에버엑스 <span>·</span> 기획 단계부터 참여한 임상 QA</p><h3 id="title-cure">MORA Cure</h3><p class="dossier-deck">기획 단계부터 참여해 검증 범위를 정하고, 기능·환자 데이터·임상 산출물을 함께 관리했습니다.</p></header>
+        <header><p class="dossier-meta">에버엑스 <span>·</span> 임상 QA</p><h3 id="title-cure">MORA Cure</h3><p class="dossier-deck">기획 단계부터 제품 검증을 계획하고 임상 검증 산출물을 관리했습니다.</p></header>
         <dl class="case-facts">
-          <div><dt>품질 과제</dt><dd>기획 단계부터 임상 검증용 웹·앱의 QA를 맡았습니다. 제품의 요구사항을 테스트 계획과 검증 조건으로 구체화하고, 환자 데이터의 정상 노출과 기능 동작을 확인할 근거를 갖춰야 했습니다.</dd></div>
-          
-          <div class="case-contribution"><dt>주요 기여</dt><dd><p><strong>기획 단계의 검증 범위·계획 수립.</strong> 개발 스쿼드와 테스트 환경·로드맵을 협의하고, 테스트 계획과 웹·앱 TC를 설계했습니다.</p><p><strong>기능과 환자 데이터의 적합성 검증.</strong> 모바일 실기기에서 동작을 확인하고, Swagger를 활용해 데이터 적합성을 검증했습니다. 환자 데이터가 주차별로 정상 노출되는지도 확인했습니다.</p><p><strong>임상 검증 산출물 관리.</strong> 규제 요구사항을 테스트 조건과 산출물에 반영하고, 이후 임상 문서 재제출·보완에도 대응했습니다.</p></dd></div>
-          <div class="case-result"><dt>결과</dt><dd>MORA Cure 프로젝트가 임상 승인을 획득했습니다.</dd></div>
+          <div><dt>제품·QA 범위</dt><dd>관리자 웹과 사용자 앱으로 구성된 헬스케어 제품입니다. 기획 단계부터 두 환경의 기능 테스트를 맡았고, 환자 데이터가 해당 주차에 맞게 표시되는지 검증했습니다.</dd></div>
+          <div class="case-contribution"><dt>주요 기여</dt><dd>
+            <p><strong>기획 단계의 요구사항 검토와 테스트 설계.</strong> 개발 스쿼드와 테스트 환경·로드맵을 협의하고, 요구사항을 바탕으로 관리자 웹·사용자 앱의 테스트 계획과 TC를 작성했습니다.</p>
+            <p><strong>기능과 환자 데이터 검증.</strong> 사용자 앱의 동작을 실기기에서 테스트하고, Swagger로 데이터의 적합성을 확인했습니다. 환자 데이터가 주차별로 정상 노출되는지도 검증했습니다.</p>
+            <p><strong>임상 검증 산출물 관리.</strong> 규제 요구사항을 테스트 조건과 산출물에 반영하고, 임상 문서 보완과 재제출에 대응했습니다.</p>
+          </dd></div>
+          <div class="case-result"><dt>주요 성과</dt><dd>QA 검증 산출물 보완과 재제출 대응을 통해 프로젝트의 임상 승인에 기여했습니다.</dd></div>
         </dl>
       </article>
       <article id="case-datumo" class="dossier-panel" data-case="datumo" aria-labelledby="title-datumo">
-        <header><p class="dossier-meta">셀렉트스타 <span>·</span> SaaS 기능·성능 검증</p><h3 id="title-datumo">DATUMO</h3><p class="dossier-deck">기능의 정상 동작과 대량 데이터 처리 규모를 함께 확인했습니다.</p></header>
+        <header><p class="dossier-meta">셀렉트스타 <span>·</span> 기업용 SaaS QA</p><h3 id="title-datumo">DATUMO</h3><p class="dossier-deck">기획 단계부터 상용화를 준비하며 웹 기능과 대량 업로드를 검증했습니다.</p></header>
         <dl class="case-facts">
-          <div><dt>품질 과제</dt><dd>기업용 데이터 관리 SaaS의 상용화를 위한 QA를 맡았습니다. 웹 기능의 정상 동작과 함께 대량 데이터를 올릴 때 서비스가 감당할 수 있는 규모를 확인해야 했습니다.</dd></div>
-          
-          <div class="case-contribution"><dt>주요 기여</dt><dd><p><strong>상용화를 위한 기능 검증.</strong> 웹 기능별 TC를 설계·실행하고, 대량 업로드는 데이터 규모를 바꿔가며 실제 처리 결과를 확인했습니다.</p><p><strong>개발팀과 처리 범위 교차 확인.</strong> 백엔드 개발자와 수십만 건의 데이터를 업로드해 최대 처리 규모와 적정 규모를 구분했습니다. 화면의 정상 동작만으로 판단하기 어려운 성능 범위를 실제 데이터로 확인했습니다.</p></dd></div>
-          <div class="case-result"><dt>결과</dt><dd>DATUMO는 10개 이상의 대기업 고객사에 납품됐습니다.</dd></div>
+          <div><dt>제품·QA 범위</dt><dd>기업용 데이터 관리 SaaS입니다. 상용화에 필요한 웹 기능과 대량 데이터 업로드의 처리 동작을 검증했습니다.</dd></div>
+          <div class="case-contribution"><dt>주요 기여</dt><dd>
+            <p><strong>상용화를 위한 기능 검증.</strong> 기획 단계부터 QA에 참여해 웹 기능별 TC를 설계·실행했습니다.</p>
+            <p><strong>백엔드 개발자와 대량 업로드 검증.</strong> 백엔드 개발자와 수십만 건의 데이터를 올리고, 업로드 건수에 따라 처리 결과가 어떻게 달라지는지 비교했습니다.</p>
+          </dd></div>
+          <div class="case-result"><dt>주요 성과</dt><dd>상용화 준비 과정에서 한 번에 업로드할 수 있는 최대 건수와 운영에 적정한 건수를 판단할 근거를 마련했습니다.</dd></div>
+          <div class="case-status"><dt>제품 현황</dt><dd>10개 이상의 대기업 고객사에 납품됐습니다.</dd></div>
         </dl>
       </article>
       <article id="case-cash" class="dossier-panel" data-case="cash" aria-labelledby="title-cash">
-        <header><p class="dossier-meta">셀렉트스타 <span>·</span> 플랫폼 통합·회귀 검증</p><h3 id="title-cash">캐시미션</h3><p class="dossier-deck">개별 기능부터 채널 간 연결까지, 전 플랫폼의 검증 범위를 정리했습니다.</p></header>
+        <header><p class="dossier-meta">셀렉트스타 <span>·</span> 전 플랫폼 QA</p><h3 id="title-cash">캐시미션</h3><p class="dossier-deck">요구사항 검토부터 플랫폼 간 통합·회귀 검증까지 맡았습니다.</p></header>
         <dl class="case-facts">
-          <div><dt>품질 과제</dt><dd>데이터 가공 크라우드소싱 플랫폼에서 웹·앱·어드민 QA를 전담했습니다. 각 채널의 기능과 변경이 반영된 뒤의 통합 동작을 함께 검증해야 했습니다.</dd></div>
-          
-          <div class="case-contribution"><dt>주요 기여</dt><dd><p><strong>채널을 연결한 기능·통합·회귀 검증.</strong> Web·Android·iOS·Admin을 함께 확인하고, 변경 후 영향을 검토했습니다. 발견한 결함을 분석해 검증 항목의 우선순위를 정했습니다.</p><p><strong>팀이 함께 검증하는 기준 마련.</strong> QA가 1명에서 2명으로 늘면서 채널별 범위와 담당을 나눴습니다. 공통으로 사용할 테스트 환경을 정리해 개인의 확인을 팀 단위 검증으로 확장했습니다.</p></dd></div>
-          <div class="case-result"><dt>결과</dt><dd>빠른 릴리즈 주기에도 검증 근거를 전달하고, 재사용 가능한 문서와 테스트 환경을 구축해 팀의 QA 환경을 표준화했습니다.</dd></div>
+          <div><dt>제품·QA 범위</dt><dd>데이터 가공 크라우드소싱 플랫폼입니다. 웹·Android·iOS·관리자 웹에서 기능·통합·회귀 검증을 수행했습니다.</dd></div>
+          <div class="case-contribution"><dt>주요 기여</dt><dd>
+            <p><strong>기획 검토부터 변경 영향 확인까지.</strong> 기획 단계에서 요구사항을 검토하고 테스트를 설계·실행했습니다. 변경 사항이 다른 플랫폼과 기존 기능에 미치는 영향을 확인해 검증 우선순위를 정했습니다.</p>
+            <p><strong>QA 인원 확대에 맞춰 역할 분담.</strong> QA가 1명에서 2명으로 늘면서 검증 업무를 나누고, 팀이 공통으로 사용할 테스트 환경을 정리했습니다.</p>
+          </dd></div>
+          <div class="case-result"><dt>주요 성과</dt><dd>검증 근거를 남기는 문서와 공통 테스트 환경을 마련했습니다. 빠른 배포 주기에도 팀원들이 같은 기준으로 테스트하고 결과를 공유할 수 있었습니다.</dd></div>
         </dl>
       </article>
     </div>
   </div>
 </div></section>
 
+
+<section id="impact" class="org-impact" aria-labelledby="impact-heading"><div class="wrap">
+  <div class="dossier-section-head"><div class="eyebrow">QA LEADERSHIP</div><h2 id="impact-heading">제품과 팀을 연결하는 QA 리더십</h2><p class="section-description">제품별 검증 기준과 팀의 역할을 정립하고, 개발팀과 배포 일정을 조율했습니다.<br>팀이 함께 사용할 문서와 도구를 만들어 QA 운영에 적용했습니다.</p></div>
+  <div class="org-columns">
+    <article class="org-company"><header><span class="org-role">QA Lead · 2024.03–2025.05</span><h3>에버엑스</h3></header>
+      <div class="org-item"><h4>제품 이해도를 기준으로 나눈 검증 업무</h4><p>세 제품을 병행하면서 각 제품을 잘 아는 QA가 주 담당을 맡았습니다. 검증 일정이 겹칠 때도 각자 맡은 제품의 테스트를 진행했습니다.</p><p class="org-change">QA팀이 2명에서 4명으로 늘면서 테스트 케이스 관리 기준과 온보딩 문서를 정리하고, 팀원들과 테스트 리포트와 검증 사례를 공유했습니다.</p></div>
+      <div class="org-item" id="case-cli"><h4>QA가 직접 준비하는 테스트 데이터</h4><p>개발자에게 요청하거나 스크립트를 수정하던 데이터 준비 과정을 개선하기 위해, 조건 입력으로 데이터를 생성·검증하는 CLI 도구를 직접 개발했습니다.</p><p class="org-change">QA가 코드를 수정하지 않고도 필요한 테스트 데이터를 직접 준비할 수 있게 했습니다.</p></div>
+    </article>
+    <article class="org-company"><header><span class="org-role">QA Lead · 2020.10–2023.04</span><h3>셀렉트스타</h3></header>
+      <div class="org-item"><h4>개발팀과 맞춘 배포·검증 절차</h4><p>비정기적으로 배포하던 환경에서 개발 리더들과 협의해 스프린트 기반 개발·배포 체계로 전환했습니다. 단계별 QA 검증 절차와 산출물도 정의해 적용했습니다.</p><p class="org-change">정해진 배포 주기를 기준으로 QA 일정을 미리 계획할 수 있게 했습니다.</p></div>
+      <div class="org-item"><h4>팀 확대에 맞춘 역할과 검증 우선순위</h4><p>캐시미션 전 플랫폼 QA를 맡았으며, QA 인원이 1명에서 2명으로 확대되는 과정에서 업무 분배와 검증 우선순위 기준을 정리했습니다.</p><p class="org-change">공통 테스트 환경과 문서를 마련해 담당자가 달라도 같은 조건에서 검증할 수 있게 했습니다.</p></div>
+    </article>
+  </div>
+  <aside class="org-common" aria-labelledby="selectstar-common-heading">
+    <h3 id="selectstar-common-heading">셀렉트스타 공통 업무 · 기획 검토와 운영 VOC 대응</h3>
+    <p>기획 단계부터 요구사항을 검토했습니다. 사용자 제보(VOC)가 들어오면 문제를 재현하고, 발생 조건과 관찰한 증상을 개발팀에 전달해 수정에 대응했습니다.</p>
+  </aside>
+</div></section>
 
 <section class="quality-overview" id="competencies" aria-labelledby="quality-heading"><div class="wrap">
 <div class="quality-overview-heading"><div><div class="eyebrow">QUALITY APPROACH</div><h2 id="quality-heading">제가 품질을 다루는 방식</h2></div>
@@ -109,15 +176,15 @@
 <div class="quality-connector" aria-hidden="true"><span></span></div>
 <article class="quality-card"><div class="quality-card-marker"><b>02</b><span>CROSS-LAYER VALIDATION</span></div><h3>로그·데이터 교차 검증</h3><p>UI·로그·API 응답과 실제 데이터를 상호 대조합니다.</p><div class="quality-signal"><span>UI</span><b>↔</b><span>LOG</span><b>↔</b><span>DATA</span></div></article>
 <div class="quality-connector" aria-hidden="true"><span></span></div>
-<article class="quality-card"><div class="quality-card-marker"><b>03</b><span>QA ENGINEERING</span></div><h3>QA 파이프라인 설계</h3><p>검증 경험을 반복 가능한 체계로 남깁니다.</p><div class="quality-signal"><span>REQ</span><b>→</b><span>TC</span><b>→</b><span>검증</span><b>→</b><span>보고</span></div></article>
+<article class="quality-card"><div class="quality-card-marker"><b>03</b><span>QA ENGINEERING</span></div><h3>QA 파이프라인 설계</h3><p>검증 경험을 반복 가능한 체계로 남깁니다.</p><div class="quality-signal"><span>요구사항</span><b>→</b><span>테스트 케이스</span><b>→</b><span>검증</span><b>→</b><span>보고</span></div></article>
 </div></div></section>
 
 <section id="lab" class="lab-casebook" aria-labelledby="lc-heading">
   <div class="wrap">
     <div class="lc-intro">
-      <div><div class="lc-kicker">AI & AUTOMATION</div><h2 id="lc-heading">AI를 검증과 실행으로 연결합니다.</h2><p class="section-description">AI가 만든 초안을 요구사항과 대조하고, 실제 제품의 동작으로 확인합니다. 반복 작업은 도구로 옮기고 검증 기준과 판정은 QA가 검토합니다.</p></div>
+      <div><div class="lc-kicker">AI & AUTOMATION</div><h2 id="lc-heading">테스트 설계와 실행에 활용한 AI·자동화</h2><p class="section-description">Flexum에서는 AI로 테스트 케이스 초안을 작성했습니다. 개인 프로젝트에서는 테스트 실행부터 결함 보고까지 이어지는 웹·앱 QA 도구를 만들었습니다.</p></div>
     </div>
-    <div class="ai-context"><div><span class="context-label">실무 · Flexum</span><h3>Figma MCP로 TC 초안 작성</h3><p>기획 정보를 바탕으로 AI가 초안을 작성하도록 구성했습니다. 제품 로직과 결과지 생성 과정은 직접 확인해 검증 항목을 보완했습니다.</p><a href="#case-flexum">실무 사례 보기 <span aria-hidden="true">↗</span></a></div><div><span class="context-label">개인 프로젝트 · 웹·앱 QA 도구</span><h3>TC와 실행·결과·보고를 연결</h3><p>TC 검토부터 Playwright·Appium 실행, 실패 기록 확인과 Jira 연동까지 이어지는 도구를 설계·구현하고 있습니다. 일부 기능을 소규모 데모에서 검증하며 개선하고 있습니다.</p><div class="project-repo-links" role="group" aria-label="개인 프로젝트 GitHub 저장소"><a class="project-repo-button" href="https://github.com/song1652/qa-native-fixed" target="_blank" rel="noopener" aria-label="웹 QA 저장소 GitHub에서 새 탭으로 열기"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98a4.35 4.35 0 0 1 1.16 3.02c0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>웹 QA 저장소<small>Playwright · pytest</small></span><b aria-hidden="true">↗</b></a><a class="project-repo-button" href="https://github.com/song1652/qa-native-app" target="_blank" rel="noopener" aria-label="앱 QA 저장소 GitHub에서 새 탭으로 열기"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98a4.35 4.35 0 0 1 1.16 3.02c0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>앱 QA 저장소<small>Appium · pytest</small></span><b aria-hidden="true">↗</b></a></div></div></div>
+    <div class="ai-context"><div><span class="context-label">실무 · Flexum</span><h3>Figma MCP로 TC 초안 작성</h3><p>Figma 화면과 사용자 흐름을 바탕으로 초안을 만들었습니다. 제품 로직과 결과지 생성 과정은 직접 확인해 검증 항목을 보완했습니다.</p><a href="#case-flexum">실무 사례 보기 <span aria-hidden="true">↗</span></a></div><div><span class="context-label">개인 프로젝트 · 웹·앱 QA 도구</span><h3>TC와 실행·결과·보고를 연결</h3><p>웹·앱 QA 도구를 직접 구상하고 설계·제작했습니다. Playwright·Appium 실행과 실패 기록 확인, Jira 연동을 하나의 흐름으로 연결했습니다. 일부 기능을 소규모로 실행·검증했으며, 회사 업무나 운영 환경에 적용한 경험은 없습니다.</p><div class="project-repo-links" role="group" aria-label="개인 프로젝트 GitHub 저장소"><a class="project-repo-button" href="https://github.com/song1652/qa-native-fixed" target="_blank" rel="noopener" aria-label="웹 QA 저장소 GitHub에서 새 탭으로 열기"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98a4.35 4.35 0 0 1 1.16 3.02c0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>웹 QA 저장소<small>Playwright · pytest</small></span><b aria-hidden="true">↗</b></a><a class="project-repo-button" href="https://github.com/song1652/qa-native-app" target="_blank" rel="noopener" aria-label="앱 QA 저장소 GitHub에서 새 탭으로 열기"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98a4.35 4.35 0 0 1 1.16 3.02c0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>앱 QA 저장소<small>Appium · pytest</small></span><b aria-hidden="true">↗</b></a></div></div></div>
     <div class="lab-evidence-heading"><span>개인 프로젝트 · QA 자동화 흐름</span><p>TC 작성부터 실행, 결과 확인과 결함 보고까지 이어집니다.</p></div>
     <div class="lc-nav" aria-label="자동화 작업 단계">
       <a id="lc-tab-write" href="#lc-write" data-lc-key="write"><small>01</small>TC 작성·검토</a>
@@ -131,7 +198,7 @@
 
     <article class="lc-panel" id="lc-run"><div class="lc-panelhead"><div><div class="lc-tag">GENERATE & RUN</div><h3>검토한 TC를 웹·앱 실행으로</h3></div></div><p class="process-description">웹은 TC와 페이지 구조에서 실행 코드를 만들고, 앱은 화면에서 선택한 요소와 동작을 코드로 연결합니다.</p><div class="process-grid"><div><h4>입력</h4><p>검토한 TC, 웹 페이지 구조 또는 앱에서 기록한 동작</p></div><div><h4>처리</h4><p>Playwright·Appium과 pytest로 테스트 실행</p></div><div><h4>QA 검토</h4><p>요소 선택, 대기 조건과 기대 결과가 실제 동작에 맞는지 확인</p></div><div><h4>산출물</h4><p>다시 실행할 수 있는 테스트 코드와 실행 결과</p></div></div></article>
 
-    <article class="lc-panel" id="lc-report"><div class="lc-panelhead"><div><div class="lc-tag">TEST REPORT</div><h3>기대 결과와 실제 동작을 비교</h3></div></div><p class="process-description">케이스별 판정과 실패 상세를 함께 보여줘, 어떤 조건에서 무엇이 달랐는지 확인할 수 있도록 구성했습니다.</p><div class="process-grid"><div><h4>입력</h4><p>TC의 사전 조건·실행 절차·기대 결과와 실행 기록</p></div><div><h4>처리</h4><p>실행별 통과·실패 요약과 케이스별 결과를 리포트로 정리</p></div><div><h4>QA 검토</h4><p>기대 동작과 실제 현상을 비교하고 실패 원인 확인</p></div><div><h4>산출물</h4><p>케이스별 판정과 실패 상세를 확인할 수 있는 결과 리포트</p></div></div></article>
+    <article class="lc-panel" id="lc-report"><div class="lc-panelhead"><div><div class="lc-tag">TEST REPORT</div><h3>기대 결과와 실제 동작을 비교</h3></div></div><p class="process-description">케이스별 판정과 실패한 단계의 기록을 함께 보여줘 어떤 조건에서 무엇이 달랐는지 확인할 수 있도록 구성했습니다.</p><div class="process-grid"><div><h4>입력</h4><p>TC의 사전 조건·실행 절차·기대 결과와 실행 기록</p></div><div><h4>처리</h4><p>실행별 통과·실패 요약과 케이스별 결과를 리포트로 정리</p></div><div><h4>QA 검토</h4><p>기대 동작과 실제 현상을 비교하고 실패 원인 확인</p></div><div><h4>산출물</h4><p>케이스별 판정과 실패 상세를 확인할 수 있는 결과 리포트</p></div></div></article>
 
     <article class="lc-panel" id="lc-evidence"><span id="lc-app-evidence" class="evidence-anchor" aria-hidden="true"></span><div class="lc-panelhead"><div><div class="lc-tag">FAILURE EVIDENCE</div><h3>실패한 순간을 다시 확인할 수 있게</h3></div></div><p class="process-description">실행 중 수집한 화면·영상·로그를 케이스와 연결해, 실패 당시의 동작과 오류를 함께 확인할 수 있도록 했습니다.</p><div class="process-grid"><div><h4>화면·영상</h4><p>실패 시점의 스크린샷과 실행 영상을 저장해 당시의 동작 확인</p></div><div><h4>웹 실행 기록</h4><p>브라우저 콘솔·네트워크 오류와 Playwright Trace로 실패 구간 추적</p></div><div><h4>앱 실행 기록</h4><p>케이스와 재시도별 스크린샷·영상·기기 로그를 실행 상세에서 확인</p></div><div><h4>보존 방식</h4><p>앱은 실패·재시도 기록을 기본 보존하고, 설정에 따라 전체 시도 기록 저장</p></div></div></article>
 
@@ -141,27 +208,14 @@
   <dialog id="lc-zoom" aria-labelledby="lc-zoom-label"><div class="lc-zoomtop"><strong id="lc-zoom-label">화면 크게 보기</strong><button type="button" aria-label="확대 화면 닫기">×</button></div><img alt="" id="lc-zoom-image"></dialog>
 </section>
 
-<section id="impact" class="org-impact" aria-labelledby="impact-heading"><div class="wrap">
-  <div class="dossier-section-head"><div class="eyebrow">QA LEADERSHIP</div><h2 id="impact-heading">제품과 팀을 연결하는 QA 리더십</h2><p class="section-description">제품별 검증 기준과 팀의 역할을 정립하고, 개발팀과 배포 일정을 조율했습니다.<br>팀이 함께 사용할 문서와 도구를 만들어 QA 운영에 적용했습니다.</p></div>
-  <div class="org-columns">
-    <article class="org-company"><header><span class="org-role">QA Lead · 2024.03–2025.05</span><h3>에버엑스</h3></header>
-      <div class="org-item"><h4>여러 제품을 검증하는 팀의 공통 기준</h4><p>QA 2명이 3개 제품을 병행 검증하며 스쿼드별 검증 범위와 일정을 조율했습니다. 팀이 4명으로 확대되면서 제품별 역할을 나누고, TC 관리 기준과 온보딩 문서를 정리했습니다.</p><p class="org-change">공통 문서와 테스트 리포트, 자동화 코드·검증 사례를 공유해 팀원이 같은 기준으로 업무를 이어가도록 했습니다.</p></div>
-      <div class="org-item" id="case-cli"><h4>QA가 직접 준비하는 테스트 데이터</h4><p>개발자에게 요청하거나 스크립트를 수정하던 데이터 준비 과정을 개선하기 위해, 조건 입력으로 데이터를 생성·검증하는 CLI 도구를 직접 개발했습니다.</p><p class="org-change">QA가 코드를 수정하지 않고도 필요한 테스트 데이터를 직접 준비할 수 있게 했습니다.</p></div>
-    </article>
-    <article class="org-company"><header><span class="org-role">QA Lead · 2020.10–2023.04</span><h3>셀렉트스타</h3></header>
-      <div class="org-item"><h4>개발팀과 맞춘 배포·검증 절차</h4><p>비정기적으로 배포하던 환경에서 개발 리더들과 협의해 스프린트 기반 개발·배포 체계로 전환했습니다. 단계별 QA 검증 절차와 산출물도 정의해 적용했습니다.</p><p class="org-change">정해진 배포 주기를 기준으로 QA 일정을 미리 계획할 수 있게 했습니다.</p></div>
-      <div class="org-item"><h4>팀 확대에 맞춘 역할과 검증 우선순위</h4><p>캐시미션 전 플랫폼 QA를 맡았으며, QA 인원이 1명에서 2명으로 확대되는 과정에서 업무 분배와 검증 우선순위 기준을 정리했습니다.</p><p class="org-change">개인이 담당하던 검증 업무를 팀이 나누어 수행할 수 있도록 역할과 기준을 정리했습니다.</p></div>
-    </article>
-  </div>
-</div></section>
 <section id="principles" class="principles-section" aria-labelledby="principles-heading"><div class="wrap">
-<div class="dossier-section-head"><div class="eyebrow">QA Principles</div><h2 id="principles-heading">경험에서 정리한 QA 원칙</h2><p class="section-description">자동화와 AI 활용 과정에서 발견한 문제를, 다음 검증의 기준으로 정리했습니다.</p></div>
+<div class="dossier-section-head"><div class="eyebrow">QA Principles</div><h2 id="principles-heading">경험에서 정리한 QA 원칙</h2><p class="section-description">회귀 자동화와 AI를 활용한 테스트 설계에서 정리한 두 가지 원칙입니다.</p></div>
 <div class="principles-grid">
-<article class="principle-feature"><div class="principle-copy"><span class="principle-meta">자동화 안정성 · MORA RTM / REHAB</span><h3><a href="../notes/ui-testability/">업데이트에도 유지되는<br>UI 식별자의 중요성</a></h3><p>제품 업데이트로 XPath가 바뀌는 문제를 개발팀과 고유 ID 적용으로 개선했습니다. 반영 후 업데이트에서도 자동화가 정상 동작하는지 확인했습니다.</p></div>
+<article class="principle-feature"><div class="principle-copy"><span class="principle-meta">자동화 안정성 · MORA RTM / REHAB</span><h3><a href="../notes/ui-testability/">업데이트에도 유지되는<br>UI 식별자의 중요성</a></h3><p>화면 구조가 바뀌자 회귀 테스트가 기존 요소를 찾지 못했습니다. 개발팀에 고유 ID를 요청하고, 적용 후 다음 업데이트에서 테스트를 다시 실행했습니다.</p></div>
 <div class="principle-visual"><span>적용하고 확인한 경험</span><div class="principle-path"><strong>XPath 기반 탐색</strong><i aria-hidden="true">→</i><strong>고유 ID 적용</strong></div><p>제품의 테스트 가능성도 QA의 개선 대상입니다.</p></div>
 <a class="principle-link" href="../notes/ui-testability/">경험 자세히 보기 <span aria-hidden="true">↗</span></a></article>
-<article class="principle-feature"><div class="principle-copy"><span class="principle-meta">AI 활용 · 테스트 케이스 설계</span><h3><a href="../notes/ai-test-context/">AI 테스트 설계는<br>충분한 맥락에서 시작됩니다</a></h3><p>Figma만으로 생성한 TC는 검토 당시 필요한 내용의 약 70% 수준으로 느껴졌습니다. 화면뿐 아니라 PRD·정책·관련 문서까지 제공해야 한다는 작성 원칙을 세웠습니다.</p></div>
-<div class="principle-visual"><span>경험에서 얻은 작성 원칙</span><div class="principle-path"><strong>Figma</strong><i aria-hidden="true">+</i><strong>PRD·정책·관련 문서</strong></div><p>화면과 함께, 기대 결과를 판단할 근거를 전달합니다.</p></div>
+<article class="principle-feature"><div class="principle-copy"><span class="principle-meta">AI 활용 · 테스트 케이스 설계</span><h3><a href="../notes/ai-test-context/">AI가 작성한 TC는<br>실제 동작으로 검토합니다</a></h3><p>화면만 보고 만든 초안에는 결과지가 만들어지는 조건까지 담기 어렵습니다. 제품 요구사항 문서(PRD)와 실제 동작을 대조해 빠진 항목을 채웁니다.</p></div>
+<div class="principle-visual"><span>TC 초안을 검토하는 근거</span><div class="principle-path"><strong>PRD·관련 문서</strong><i aria-hidden="true">+</i><strong>실제 제품 동작</strong></div><p>기대 결과와 누락 조건을 점검합니다.</p></div>
 <a class="principle-link" href="../notes/ai-test-context/">경험 자세히 보기 <span aria-hidden="true">↗</span></a></article>
 </div></div></section><section class="closing"><div class="wrap"><div class="eyebrow">QA Philosophy</div><h2>검증의 기준을 세우고,<br>팀이 함께 쓸 수 있게 남깁니다.</h2><p>제품의 흐름을 이해하고, 실제 동작을 근거로 확인하며,<br class="wide"> 반복되는 검증을 절차와 코드로 정리합니다.</p></div></section></main>
 <footer><div class="wrap foot"><div><strong>송경진</strong><span>QA Engineer</span></div><div><a href="mailto:skj942@nate.com">skj942@nate.com ↗</a><a href="https://github.com/song1652" target="_blank" rel="noopener">GitHub ↗</a><a href="#home" aria-label="처음으로">↑</a></div></div></footer>

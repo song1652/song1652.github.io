@@ -249,6 +249,8 @@ footer{background:#17263d;border:0;color:#dce6f5;padding-block:30px}
 .case-contribution dd strong{font-weight:700;color:#30496e}
 .case-facts>.case-result{margin-top:12px;padding:17px 19px;border:1px solid #dce6fb;border-radius:10px;grid-template-columns:70px minmax(0,1fr);background:#f2f6ff}
 .case-result dt{font-weight:800;color:#3159ba}
+.case-facts>.case-status{margin-top:12px;border-top:0;padding-block:8px 0}
+.case-facts>.case-status dd{color:#5b6c88;font-size:13px}
 .approach-section{background:#f7f8fb}
 .approach-section .dossier-section-head{position:relative;border-bottom:1px solid #d8e1f1;padding-bottom:22px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 25px}
 .approach-section .eyebrow{grid-column:1/3}
