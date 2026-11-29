@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f8fb">
+<meta name="description" content="Flexum의 간헐적 크래시 재현 경험을 바탕으로, 재현 조건과 발생 시점의 로그를 함께 공유하는 QA 원칙을 소개합니다.">
+<title>재현 조건과 발생 시점의 로그를 함께 공유합니다 | 송경진</title>
+<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../refresh.css"><link rel="stylesheet" href="../../article.css"><link rel="stylesheet" href="../../motion.css"><link rel="stylesheet" href="../../typography.css">
+</head>
+<body class="article-page">
+<a class="skip" href="#article-content">본문 바로가기</a>
+<header class="article-header"><div class="wrap"><a class="article-brand" href="../../portfolio/">송경진 <span>QA ENGINEER</span></a><nav aria-label="페이지 이동"><a href="../../portfolio/cases/flexum/">포트폴리오로 돌아가기 <span aria-hidden="true">↗</span></a><a href="../../">홈</a></nav></div></header>
+<main>
+  <section class="article-hero"><div class="article-wrap">
+    <div class="article-breadcrumb"><a href="../../portfolio/cases/flexum/">Flexum 제품 경험</a><span aria-hidden="true">/</span><span>Issue Reproduction</span></div>
+    <div class="article-kicker">결함 재현 · FLEXUM</div>
+    <h1>재현 조건과 발생 시점의<br>로그를 함께 공유합니다</h1>
+    <p class="article-lead">Flexum 검진 앱에서 간헐적으로 발생하는 크래시를 재현하고, Logcat으로 발생 시점의 로그를 직접 확인해 개발팀에 공유했습니다. 증상과 로그를 같은 실행 조건에 연결하면 개발팀이 어떤 상황을 조사해야 하는지 파악할 수 있습니다.</p>
+    <div class="article-tags"><span>Android 셋톱박스</span><span>Logcat</span><span>개발팀 협업</span></div>
+  </div></section>
+  <article id="article-content" class="article-wrap article-content">
+    <section><div class="article-section-label">CONTEXT</div><h2>실기기에서 간헐적 크래시를 재현했습니다</h2><p>Android 셋톱박스를 노트북에 연결한 상태에서 검진 앱을 반복 실행했습니다. AI는 반복 실행의 보조 도구로 활용했고, 크래시 발생 시점의 로그는 제가 Logcat으로 직접 추출하고 확인했습니다.</p></section>
+    <section><div class="article-section-label">QA PRINCIPLE</div><h2>증상이 발생한 조건과 시점을 함께 남깁니다</h2><p>개발팀이 같은 상황을 다시 확인할 수 있도록 실행 환경과 재현 단계, 관찰한 증상을 기록합니다. 로그는 해당 증상이 발생한 시점과 연결해 공유합니다.</p><div class="article-callout"><strong>결함 보고에 담는 정보</strong><ul><li>재현 환경과 문제가 나타난 동작</li><li>기대 동작과 실제로 관찰한 증상</li><li>발생 시점과 그 시점에 해당하는 로그</li></ul></div></section>
+    <footer class="article-ending"><a href="../../portfolio/cases/flexum/">Flexum 제품 사례 보기 <span aria-hidden="true">→</span></a></footer>
+  </article>
+</main>
+</body>
+</html>

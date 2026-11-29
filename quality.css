@@ -30,3 +30,11 @@
 .quality-flow-phrase.is-active{color:#244ac3;background:#eaf0ff;box-shadow:inset 0 0 0 1px #3e6bf21f;animation:quality-phrase-focus .32s ease both}
 @keyframes quality-phrase-focus{from{transform:translateY(1px) scale(.97)}to{transform:translateY(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){.quality-overview .quality-card,.quality-overview .quality-connector{opacity:1!important;transform:none!important;transition:none}.quality-overview .quality-connector span{clip-path:inset(0)!important;transition:none}.quality-flow-phrase{animation:none!important;transition:none}}
+@media (max-width: 700px) {
+  .quality-overview { grid-template-columns: minmax(0, 1fr); }
+  .quality-overview-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .quality-flow-summary { flex-wrap: wrap; }
+  .quality-card-grid { grid-template-columns: minmax(0, 1fr); }
+  .quality-connector { display: none; }
+  .quality-card { min-height: auto; }
+}

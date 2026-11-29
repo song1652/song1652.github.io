@@ -56,7 +56,7 @@ a,button{touch-action:manipulation}
 .timeline details dl{font-size:13px;line-height:1.8}
 .dossier-work{background:var(--pale)}
 .dossier-layout{display:block}
-.dossier-index{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;border:0;margin-bottom:22px}
+.dossier-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border:0;margin-bottom:22px}
 .dossier-index a{display:flex;flex-direction:column;align-items:flex-start;min-width:0;gap:7px;border:1px solid #dde5f1;border-radius:12px;background:#fff;padding:19px 17px;min-height:160px;transition:background .2s,border-color .2s,box-shadow .2s}
 .dossier-index a::after{display:none}
 .dossier-index a>span{font-size:10px;color:#566781}
