@@ -20,13 +20,14 @@
   .lc-record dl dt{padding:10px 0 1px}
   .lc-record dl dd{border-top:0;padding:2px 0 8px;font-size:14px}
 }
-.workflow-story{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,2.5fr);gap:clamp(20px,3vw,42px);align-items:start}
-.workflow-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
-.workflow-shots .lc-figure img{width:100%;max-height:none}
+.workflow-story{display:grid;gap:12px;margin-top:24px}
+.workflow-shots{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.workflow-shots .lc-figure{width:calc((100% - 16px)/2)}
+.workflow-shots .lc-figure>a{aspect-ratio:16/10}
+.workflow-shots .lc-figure img{width:100%;height:100%;max-height:none;object-fit:contain}
+@media(max-width:700px){.workflow-shots .lc-figure{width:100%}}
 .workflow-shots .lc-figure figcaption{color:#bfcee1}
-@media(max-width:700px){.workflow-story{grid-template-columns:1fr}}
-.workflow-picker{display:flex;gap:5px;margin-top:16px}
+.workflow-picker{display:flex;gap:5px}
 .workflow-picker button{font:inherit;font-size:13px;color:#d1dded;background:transparent;border:1px solid #66758a;border-radius:6px;padding:6px 11px;cursor:pointer}
 .workflow-picker button[aria-pressed=true]{background:#e3edfc;color:#213854;border-color:#e3edfc}
 .workflow-shots [hidden]{display:none}
-.workflow-shots [data-view] img{max-height:370px;object-fit:contain}
