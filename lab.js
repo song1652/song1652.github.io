@@ -72,6 +72,24 @@
   openAppEvidence();
   window.addEventListener('hashchange',openAppEvidence);
   const zoom = section.querySelector('#lc-zoom');
+  for (const picker of section.querySelectorAll('.workflow-picker')) {
+    const figures = [...picker.closest('.workflow-story').querySelectorAll('figure[data-view]')];
+    const buttons = figures.map(figure => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = figure.dataset.view;
+      picker.append(button);
+      return button;
+    });
+    function showView(index) {
+      figures.forEach((figure, i) => {
+        figure.hidden = i !== index;
+        buttons[i].setAttribute('aria-pressed', String(i === index));
+      });
+    }
+    buttons.forEach((button, i) => button.addEventListener('click', () => showView(i)));
+    showView(0);
+  }
   const zoomImage = zoom.querySelector('img');
   const zoomLabel = zoom.querySelector('strong');
   section.querySelectorAll('a[data-lc-zoom]').forEach(link => link.addEventListener('click', event => {
